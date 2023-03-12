@@ -4,5 +4,5 @@ Wiki Hauptseiten:
 - [Guides](https://github.com/Duugu/sku-wiki-deutsch/wiki/Guides-Kategorie)
 - [How Tos](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Kategorie)
 - [FAQ](https://github.com/Duugu/sku-wiki-deutsch/wiki/FAQ)
-- [Tips und Tricks](https://github.com/Duugu/sku-wiki-deutsch/wiki/Tipps-and-Tricks-Category)
-- [Wichtige Links](https://github.com/Duugu/sku-wiki-deutsch/wiki/Important-Links-Category)
+- [Tips und Tricks](https://github.com/Duugu/sku-wiki-deutsch/wiki/Tips-und-Tricks-Kategorie)
+- [Wichtige Links](https://github.com/Duugu/sku-wiki-deutsch/wiki/Wichtige-Links)

@@ -1,9 +1,9 @@
 # Table of Contents
-- [General tipps on making gold](https://github.com/Duugu/sku-wiki-deutsch/wiki/Tipps-and-Tricks-Category#general-tipps-on-making-gold)
-- [How to actually make gold](https://github.com/Duugu/sku-wiki-deutsch/wiki/Tipps-and-Tricks-Category#how-to-actually-make-gold)
-	- [Method 1: Farming and selling stuff to a NPC merchant](https://github.com/Duugu/sku-wiki-deutsch/wiki/Tipps-and-Tricks-Category#method-1-farming-and-selling-stuff-to-a-npc-merchant)
-	- [Method 2: Farming and selling at the auction house](https://github.com/Duugu/sku-wiki-deutsch/wiki/Tipps-and-Tricks-Category#method-2-farming-and-selling-at-the-auction-house)
-	- [Method 3: Farming, disenchant part of the items and sent mats from disenchanting to a banking character](https://github.com/Duugu/sku-wiki-deutsch/wiki/Tipps-and-Tricks-Category#method-3-farming-disenchant-part-of-the-items-and-sent-mats-from-disenchanting-to-a-banking-character)
+- [General tipps on making gold](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#general-tipps-on-making-gold)
+- [How to actually make gold](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#how-to-actually-make-gold)
+	- [Method 1: Farming and selling stuff to a NPC merchant](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#method-1-farming-and-selling-stuff-to-a-npc-merchant)
+	- [Method 2: Farming and selling at the auction house](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#method-2-farming-and-selling-at-the-auction-house)
+	- [Method 3: Farming, disenchant part of the items and sent mats from disenchanting to a banking character](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#method-3-farming-disenchant-part-of-the-items-and-sent-mats-from-disenchanting-to-a-banking-character)
 
 In WoW everyone always struggles with money problems at the beginning. That's why it's important to find a way to make more money.
 
