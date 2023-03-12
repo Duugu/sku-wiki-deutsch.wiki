@@ -1,9 +1,9 @@
 # Inhaltsverzeichnis
-- [NVDA Sapi installieren](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#installing-nvda-sapi)
-- [Wie man eine Aura erstellt](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#how-to-create-an-aura)
-- [Automatisches Wirken von Begleiterzaubern ein-/ausschalten](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#how-to-set-auto-casting-for-pet-spells-to-onoff)
-- [Letzter Ausweg, wenn dein Charakter feststeckt](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#Last-resort-if-your-character-is-stuck)
-- [Wie man Berufe verlernen kann](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#How-to-unlearn-professions)
+- [NVDA Sapi installieren](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Anderes#installation-von-nvda-sapi)
+- [Wie man eine Aura erstellt](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Anderes#so-erstellst-du-eine-aura)
+- [Automatisches Wirken von Begleiterzaubern ein-/ausschalten](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Anderes#so-schaltest-du-das-automatische-wirken-von-begleiterzaubern-einaus)
+- [Letzter Ausweg, wenn dein Charakter feststeckt](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Anderes#letzter-ausweg-wenn-dein-charakter-feststeckt)
+- [Wie man Berufe verlernen kann](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Anderes#wie-man-berufe-verlernt)
 
 
 # Installation von NVDA Sapi

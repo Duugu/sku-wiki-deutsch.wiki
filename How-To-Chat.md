@@ -1,6 +1,5 @@
 # Table of Contents
-- [How do I leave a chat channel?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Chat#how-do-i-leave-a-chat-channel)
+- [Wie verlasse ich einen Chat-Kanal?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Chat#how-do-i-leave-a-chat-channel)
 
-# How do I leave a chat channel?
-Type /leave plus the channels name. Alternatively type /leave TheChannelNumber. Use /chatinfo to list all channels and there names / numbers you're currently in.
-
+# Wie verlasse ich einen Chat-Kanal?
+Gib /leave und den Namen des Kanals ein. Alternativ kannst du auch /leave Kanalnummer eingeben. Benutze /chatinfo, um alle Kanäle und deren Namen/Nummern aufzulisten, in denen du dich gerade befindest.
