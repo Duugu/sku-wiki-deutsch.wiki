@@ -1,14 +1,14 @@
 # Table of Contents
-- [How / where do I repair my equipment?](https://github.com/Duugu/Sku/wiki/How-To#how--where-do-i-repair-my-equipment)
-- [How do I find available quests?](https://github.com/Duugu/Sku/wiki/How-To#how-do-i-find-available-quests)
-- [How to I get my current distance to an NPC / creature?](https://github.com/Duugu/Sku/wiki/How-To#how-to-i-get-my-current-distance-to-an-npc--creature)
-- [Where do I get details on what abilities are on my action bars and how to I customise that?](https://github.com/Duugu/Sku/wiki/How-To#where-do-i-get-details-on-what-abilities-are-on-my-action-bars-and-how-to-i-customise-that)
-- [What is that attack ability on my action bar and how is it working?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#what-is-that-attack-ability-on-my-action-bar-and-how-is-it-working)
-- [How do I find a merchant to sell or buy stuff?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#how-do-i-find-a-merchant-to-sell-or-buy-stuff)
-- [I've accidentally closed the Resurrect popup at my corpse. What now?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#ive-accidentally-closed-the-resurrect-popup-at-my-corpse-what-now)
-- [I've accidentally closed the release spirit popup after dying. What now?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#ive-accidentally-closed-the-release-spirit-popup-after-dying-what-now)
-- [How to do mining and herbalism?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-mining-and-herbalism)
-- [How to do fishing?](https://github.com/Duugu/Sku/wiki/How-To-Gameplay#How-to-do-fishing)
+- [How / where do I repair my equipment?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To#how--where-do-i-repair-my-equipment)
+- [How do I find available quests?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To#how-do-i-find-available-quests)
+- [How to I get my current distance to an NPC / creature?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To#how-to-i-get-my-current-distance-to-an-npc--creature)
+- [Where do I get details on what abilities are on my action bars and how to I customise that?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To#where-do-i-get-details-on-what-abilities-are-on-my-action-bars-and-how-to-i-customise-that)
+- [What is that attack ability on my action bar and how is it working?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#what-is-that-attack-ability-on-my-action-bar-and-how-is-it-working)
+- [How do I find a merchant to sell or buy stuff?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#how-do-i-find-a-merchant-to-sell-or-buy-stuff)
+- [I've accidentally closed the Resurrect popup at my corpse. What now?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#ive-accidentally-closed-the-resurrect-popup-at-my-corpse-what-now)
+- [I've accidentally closed the release spirit popup after dying. What now?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#ive-accidentally-closed-the-release-spirit-popup-after-dying-what-now)
+- [How to do mining and herbalism?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#How-to-do-mining-and-herbalism)
+- [How to do fishing?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#How-to-do-fishing)
 
 # How / where do I repair my equipment?
 Most weapon/armor vendors do repair. Usually you don't need to do that manually. It's enough to get to such a merchant and interact with it. The addon automatically repairs your stuff if you're interacting with a merchant who provides the option to repair. If you have enough money.

@@ -1,8 +1,8 @@
 # Table of Contents
-- [How do I navigate using waypoints, routes and close routes?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#how-do-i-navigate-using-waypoints-routes-and-close-routes)
-- [How do I navigate to my corpse on death?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#how-do-i-navigate-to-my-corpse-on-death)
-- [How to use the deeprun tram?](https://github.com/Duugu/Sku/wiki/How-To-Navigation#How-to-use-the-deeprun-tram)
-- [How to ride the elevator in Thunder Bluff](https://github.com/Duugu/Sku/wiki/How-To-Navigation#How-to-ride-the-elevator-in-Thunder-Bluff)
+- [How do I navigate using waypoints, routes and close routes?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#how-do-i-navigate-using-waypoints-routes-and-close-routes)
+- [How do I navigate to my corpse on death?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#how-do-i-navigate-to-my-corpse-on-death)
+- [How to use the deeprun tram?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#How-to-use-the-deeprun-tram)
+- [How to ride the elevator in Thunder Bluff](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#How-to-ride-the-elevator-in-Thunder-Bluff)
 
 
 

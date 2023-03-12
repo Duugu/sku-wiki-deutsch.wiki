@@ -1,10 +1,10 @@
 
 # Table of Contents
-- [Installing NVDA Sapi?](https://github.com/Duugu/Sku/wiki/How-To-Other#installing-nvda-sapi)
-- [How to create an aura](https://github.com/Duugu/Sku/wiki/How-To-Other#how-to-create-an-aura)
-- [How to set auto casting for pet spells to on/off](https://github.com/Duugu/Sku/wiki/How-To-Other#how-to-set-auto-casting-for-pet-spells-to-onoff)
-- [Last resort if your character is stuck](https://github.com/Duugu/Sku/wiki/How-To-Other#Last-resort-if-your-character-is-stuck)
-- [How to unlearn professions](https://github.com/Duugu/Sku/wiki/How-To-Other#How-to-unlearn-professions)
+- [Installing NVDA Sapi?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#installing-nvda-sapi)
+- [How to create an aura](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#how-to-create-an-aura)
+- [How to set auto casting for pet spells to on/off](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#how-to-set-auto-casting-for-pet-spells-to-onoff)
+- [Last resort if your character is stuck](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#Last-resort-if-your-character-is-stuck)
+- [How to unlearn professions](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Other#How-to-unlearn-professions)
 
 
 # Installing NVDA Sapi

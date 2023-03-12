@@ -1,4 +1,4 @@
-Wiki Main Pages:
+Wiki Hauptseiten:
 - [Wiki Startseite](https://github.com/Duugu/sku-wiki-deutsch/wiki/Home)
 - [Erste Schritte](https://github.com/Duugu/sku-wiki-deutsch/wiki/First-Steps-Category)
 - [Guides](https://github.com/Duugu/sku-wiki-deutsch/wiki/Guides-Category)
