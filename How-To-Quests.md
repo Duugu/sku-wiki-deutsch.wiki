@@ -1,42 +1,41 @@
+# Inhaltsverzeichnis
+- [Wie man die Quest "Der Tod kommt von oben" im Startgebiet des Todesritters erledigt](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Quests#how-to-do-the-death-comes-from-above-quest-in-the-death-knight-starting-area)
+- [Todesritter-Quest "Das Ende aller Dinge..."](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Quests#death-knight-quest-an-end-to-all-things)
 
-# Table of Contents
-- [How to do the Death comes from above quest in the death knight starting area](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Quests#how-to-do-the-death-comes-from-above-quest-in-the-death-knight-starting-area)
-- [Death Knight Quest "An End To All Things..."](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Quests#death-knight-quest-an-end-to-all-things)
+# So erledigst du die Quest "Der Tod kommt von oben" im Startgebiet des Todesritters
+Du musst Chat > Optionen > Einstellungen > Standard > Chat-Typen > Flüstern von Kreaturen auf "Audio" einstellen. Benutze dann die Kontrollkugel. Du kommst automatisch in eine sich bewegende Kugel, die sich zur Startposition der Quest bewegt. Das dauert etwa 15 Sekunden. Dort bekommst du etwas geflüstert. Eine spezielle Aufgabe mit Anweisungen wird automatisch gestartet. Befolge die Anweisungen, um die Kugel zu bewegen und die Zaubersprüche der Kugel zu benutzen. 
 
-# How to do the Death comes from above quest in the death knight starting area
-You need to set Chat > Options > Settings > Default > Chat types > Creature whisper to Audio. Then use the control orb. You will auto get into a moving sphere that starts moving to the quest start position. That takes around 15 seconds. There you will get some whisper. A special task with instructions will auto-start. Follow the instructions to move the orb and use the orbs spells. 
+# Todesritter-Quest "Das Ende für alle Dinge".
+Präambel: Selbst mit den unten stehenden Anweisungen ist diese Quest schwierig und kann viel Zeit in Anspruch nehmen, und du wirst oft sterben. Am einfachsten ist es, wenn du dich mit einem sehenden Spieler zusammentust und ihn die Quest machen lässt. Sie wird auch für dich zählen.
 
-# Death Knight Quest "An End To All Things..."
-Preamble: Even with the instructions below this quest is difficult and can take a lot of time, and you will die a lot. The easiest way is to group up with a sighted player and let that player do the quest. It will count for you too.
+Wenn kein sehender Spieler verfügbar ist, kannst du die Quest auch ohne sehende Hilfe lösen:
 
-If there is no sighted player available, here is how to do the quest without sighted help:
+Bevor du anfängst: Falls du es noch nicht getan hast, richte die Spiel-Tastenbelegung für Fahrzeugsteuerung > Nach oben und Nach unten zielen sowie die Belegung für "Fahrzeug verlassen" ein.
 
-Before you start: If you haven't already done so, set the key binding for Vehicle controls > Aim Up and Aim Down as well as the binding for "Exit Vehicle" to some keys.
+## Bewegung auf dem Drachen (Fahrzeug):
+Wenn du dich vorwärts und rückwärts bewegst, bewegst du dich gleichzeitig waagerecht und nach oben oder unten. Ob und wie stark du dich beim Vorwärtsbewegen nach oben oder unten bewegst, hängt von deiner aktuellen Zielrichtung ab. Du kannst die Zielrichtung mit Nach oben und Nach unten zielen ändern. Das Addon teilt dir die aktuelle Zielrichtung jedes Mal mit, wenn du sie änderst. 
 
-## Movement on the Dragon (vehicle):
-If you are moving forward and backward, you are moving horizontally and up or down at the same time. Whether and how much you are moving up or down when moving forward depends on your current aiming direction. You can set the aiming with Aim Up and Aim Down. The addon tells you the current aiming direction every time you change it. 
+Wenn die Zielrichtung 0,5 ist, zielst du genau nach vorne und bewegst dich daher genau horizontal. Wenn die Zielrichtung kleiner als 0,5 ist, zielst du nach unten und bewegst dich diagonal nach unten, wenn du dich vorwärts bewegst. Je kleiner die Zahl ist, desto mehr bewegst du dich nach unten. Bei einer Zahl von 0 zielst du senkrecht nach unten und bewegst dich somit senkrecht nach unten, wenn du dich vorwärts bewegst. Wenn die Zahl größer als 0,5 ist, zielt du nach oben. Du bewegst dich also nach oben, wenn du dich vorwärts bewegst. Bei 1 zielst du senkrecht nach oben und bewegst dich somit bei der Vorwärtsbewegung senkrecht nach oben.
 
-If the aiming direction is 0.5, you are aiming exactly forward and therefore moving exactly horizontally. If the aiming direction is less than 0.5, you are aiming downwards and thus you will move diagonally downwards when moving forwards. The smaller the number, the more downwards you move. At 0, you are aiming vertically downward and thus moving vertically downward when moving forward. If the number is more than 0.5, you are aiming up. You will move up on moving forward. At 1 you are aiming vertically upwards and thus moving vertically upwards with forward.
+Auf dem Drachen kannst du dich mit Springen (Leertaste) vertikal nach oben und mit X (Runter) nach unten bewegen. 
+Die Bewegung nach oben und unten ist immer gleich, unabhängig davon, in welche Richtung du zielst. Die Zielrichtung wirkt sich nur auf die Vorwärtsbewegung aus.
 
-On the dragon you can move up vertically with Jump (spacebar) and down with X (Move Down). 
-Moving up and down is always the same regardless of your aiming direction. The aiming direction only affects the forward movement.
-
-## Quest flow:
-You have to destroy ballista and soldiers on the ground. Those which will be firing at your dragon if you are flying too low. 
-Therefore, after getting onto the dragon, first of all fly vertically upwards (spacebar) for 6 seconds.
-Then turn your aiming direction to 0.5 to avoid flying up or down unintentionally on moving forward.
-Then fly with forward to one of the waypoints named "Scarlet Ballista".
-There turn the aiming direction to 0 (vertically down). Do not fly forward or backward anymore while the aiming is not at 0.5.
-Repeatedly press action key 1, Frozen Death Bolt, to shoot straight down.
-If there is a ballista and/or soldiers at the waypoint right now, you will hear the ding for completing quest objectives.
-Do this until there is nothing left to destroy at that waypoint.
-Then turn the aiming direction back to 0.5 to fly straight forward.
-Then fly to the next ballista waypoint.
-Turn the aiming direction back to 0 to shoot straight down. Use Action 1 to shoot.
-Keep doing this until you have completed the quest objectives, or your dragon's mana is at zero.
-If your dragons mana is at 0, do the following:
-Fly over a ballista waypoint.
-Then use the Down button (x) to fly down vertically until you hear "Flying stopped". That means you are on the ground. Then immediately press action 3 (Devour Humanoids). This will replenish your mana. But as long as you are on the ground or within their range, the soldiers and ballista will fire at you. So after action 3, immediately fly vertically up with spacebar until you get no more damage (at least 7 seconds).
-If your dragon is killed, you will fall down and die. There are flying spirit healers all over the death knight starting area, who will resurrect you where ever you are dying. That won't work for this quest. Do not let yourself be revived by them. You will be between a lot of soldiers and will instantly die again.
-Release your spirit and resurrect at the spirit healer instead.
-Then again use the dragon in your bags and start over. The already killed soldiers and ballista will count. 
+## Questablauf:
+Du musst Ballisten und Soldaten auf dem Boden zerstören. Diese werden auf deinen Drachen schießen, wenn du zu niedrig fliegst. 
+Deshalb fliegst du, nachdem du auf den Drachen gestiegen bist, zunächst 6 Sekunden lang senkrecht nach oben (Leertaste).
+Drehe dann deine Zielrichtung auf 0,5, um zu vermeiden, dass du beim Vorwärtsfliegen ungewollt nach oben oder unten fliegst.
+Fliege dann mit vorwärts zu einem der Wegpunkte namens "Scharlachrote Ballista".
+Dort drehst du die Zielrichtung auf 0 (vertikal runter). Fliege nicht mehr vorwärts oder rückwärts, solange die Zielrichtung nicht auf 0,5 steht.
+Drücke wiederholt die Aktionstaste 1, Gefrorener Todesblitz, um gerade runter zu schießen.
+Wenn sich gerade eine Ballista und/oder Soldaten am Wegpunkt befinden, hörst du das Klingeln für das Erfüllen der Questziele.
+Mach das so lange, bis es an diesem Wegpunkt nichts mehr zu zerstören gibt.
+Drehe dann die Zielrichtung wieder auf 0,5, um geradeaus zu fliegen.
+Fliege dann zum nächsten Ballista-Wegpunkt.
+Drehe die Zielrichtung wieder auf 0, um gerade runter zu schießen. Benutze Aktion 1, um zu schießen.
+Mach das so lange, bis du die Questziele erfüllt hast oder das Mana deines Drachens auf Null ist.
+Wenn das Mana deines Drachens auf 0 ist, mache Folgendes:
+Fliege über einen Ballista-Wegpunkt.
+Fliege dann mit der Nach unten Taste (x) senkrecht runter, bis du "Fliegen beendet" hörst. Das bedeutet, dass du auf dem Boden bist. Drücke dann sofort Aktion 3 (Humanoide verschlingen). Dadurch wird dein Mana wieder aufgefüllt. Solange du aber auf dem Boden oder in ihrer Reichweite bist, werden die Soldaten und die Ballista auf dich schießen. Fliege also nach Aktion 3 sofort mit der Leertaste senkrecht nach oben, bis du keinen Schaden mehr bekommst (mindestens 7 Sekunden).
+Wenn dein Drache getötet wird, fällst du herunter und stirbst. Überall im Startgebiet des Todesritters gibt es fliegende Geistheiler, die dich wiederbeleben, egal wo du stirbst. Das wird bei dieser Quest nicht funktionieren. Lass dich nicht von ihnen wiederbeleben. Du wirst zwischen einer Menge Soldaten stehen und sofort wieder sterben.
+Gib deinen Geist frei und lasse dich stattdessen beim Geistheiler wiederbeleben.
+Benutze dann wieder den Drachen in deinen Taschen und beginne von vorne. Die bereits getöteten Soldaten und Ballisten zählen mit.

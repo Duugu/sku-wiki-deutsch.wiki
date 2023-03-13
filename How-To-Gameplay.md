@@ -1,14 +1,13 @@
 # Inhaltsverzeichnis
-- [Wie / wo kann ich meine Ausrüstung reparieren?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To#how--where-do-i-repair-my-equipment)
-- [Wie finde ich verfügbare Quests?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To#how-do-i-find-available-quests)
-- [Wie erfahre ich meine aktuelle Entfernung zu einem NSC / einer Kreatur?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To#how-to-i-get-my-current-distance-to-an-npc--creature)
-- [Wo finde ich Informationen darüber, welche Fähigkeiten auf meinen Aktionsleisten stehen und wie ich sie anpassen kann?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To#where-do-i-get-details-on-what-abilities-are-on-my-action-bars-and-how-to-i-customise-that)
-- [Was ist die Angriffsfähigkeit auf meiner Aktionsleiste und wie funktioniert sie?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#what-is-that-attack-ability-on-my-action-bar-and-how-is-it-working)
-- [Wie finde ich einen Händler, um Sachen zu kaufen oder zu verkaufen?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#how-do-i-find-a-merchant-to-sell-or-buy-stuff)
-- [Ich habe versehentlich das Wiederbelebungs-Popup bei meiner Leiche geschlossen. Was nun?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#ive-accidentally-closed-the-resurrect-popup-at-my-corpse-what-now)
-- [Ich habe versehentlich das Popup-Fenster zum Freigeben meines Geistes geschlossen, nachdem ich gestorben bin. Was nun?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#ive-accidentally-closed-the-release-spirit-popup-after-dying-what-now)
-- [Wie kann ich Bergbau und Kräuterkunde betreiben?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#How-to-do-mining-and-herbalism)
-- [Wie kann ich angeln?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#How-to-do-fishing)
+- [Wie / wo kann ich meine Ausrüstung reparieren?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#wie--wo-kann-ich-meine-ausr%C3%BCstung-reparieren)
+- [Wie finde ich verfügbare Quests?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#wie-kann-ich-verf%C3%BCgbare-quests-finden)
+- [Wo finde ich Informationen darüber, welche Fähigkeiten auf meinen Aktionsleisten stehen und wie ich sie anpassen kann?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#wo-finde-ich-informationen-dar%C3%BCber-welche-f%C3%A4higkeiten-auf-meinen-aktionsleisten-sind-und-wie-ich-sie-anpassen-kann)
+- [Was ist die Angriffsfähigkeit auf meiner Aktionsleiste und wie funktioniert sie?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#was-ist-die-angriffsf%C3%A4higkeit-auf-meiner-aktionsleiste-und-wie-funktioniert-sie)
+- [Wie finde ich einen Händler, um Sachen zu kaufen oder zu verkaufen?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#wie-finde-ich-einen-h%C3%A4ndler-um-sachen-zu-kaufen-oder-zu-verkaufen)
+- [Ich habe versehentlich das Wiederbelebungs-Popup bei meiner Leiche geschlossen. Was nun?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#ich-habe-versehentlich-das-wiederbelebungs-popup-bei-meiner-leiche-geschlossen-was-nun)
+- [Ich habe versehentlich das Popup-Fenster zum Freigeben meines Geistes geschlossen, nachdem ich gestorben bin. Was nun?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#ich-habe-das-popup-zum-freigeben-meines-geistes-versehentlich-geschlossen-nachdem-ich-gestorben-bin-was-nun)
+- [Wie kann ich Bergbau und Kräuterkunde betreiben?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#wie-kann-man-bergbau-und-kr%C3%A4uterkunde-betreiben)
+- [Wie kann ich angeln?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Gameplay#wie-kann-ich-angeln)
 
 # Wie / wo kann ich meine Ausrüstung reparieren?
 Die meisten Waffen- und Rüstungsverkäufer bieten Reparaturen an. Normalerweise musst du das nicht selbst machen. Es reicht, wenn du zu einem solchen Händler gehst und mit ihm interagierst. Das Addon repariert deine Sachen automatisch, wenn du mit einem Händler interagierst, der die Möglichkeit zur Reparatur bietet. Wenn du genug Geld hast.
