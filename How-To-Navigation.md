@@ -1,10 +1,8 @@
 # Inhaltsverzeichnis
-- [Wie navigiere ich mit Wegpunkten, Routen und nahen Routen?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#how-do-i-navigate-using-waypoints-routes-and-close-routes)
-- [Wie navigiere ich nach meinem Tod zu meiner Leiche?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#how-do-i-navigate-to-my-corpse-on-death)
-- [Wie benutze ich die Tiefenbahn?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#How-to-use-the-deeprun-tram)
-- [Wie fahre ich mit dem Aufzug in Donnerfels?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#How-to-ride-the-elevator-in-Thunder-Bluff)
-
-
+- [Wie navigiere ich mit Wegpunkten, Routen und nahen Routen?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#wie-navigiere-ich-mit-wegpunkten-routen-und-nahen-routen)
+- [Wie navigiere ich nach meinem Tod zu meiner Leiche?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#wie-navigiere-ich-zu-meiner-leiche-wenn-ich-sterbe)
+- [Wie benutze ich die Tiefenbahn?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#so-benutzt-du-die-tiefenbahn)
+- [Wie fahre ich mit dem Aufzug in Donnerfels?](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Navigation#wie-man-mit-dem-aufzug-in-donnerfels-f%C3%A4hrt)
 
 # Wie navigiere ich mit Wegpunkten, Routen und nahen Routen?
 Es gibt grundsätzlich drei Möglichkeiten, zu Zielen zu navigieren: Routen, nahe Routen und Wegpunkte.

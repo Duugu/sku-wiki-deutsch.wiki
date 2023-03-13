@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
-- [Wie man die Quest "Der Tod kommt von oben" im Startgebiet des Todesritters erledigt](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Quests#how-to-do-the-death-comes-from-above-quest-in-the-death-knight-starting-area)
-- [Todesritter-Quest "Das Ende aller Dinge..."](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Quests#death-knight-quest-an-end-to-all-things)
+- [Wie man die Quest "Der Tod kommt von oben" im Startgebiet des Todesritters erledigt](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Quests#so-erledigst-du-die-quest-der-tod-kommt-von-oben-im-startgebiet-des-todesritters)
+- [Todesritter-Quest "Das Ende aller Dinge..."](https://github.com/Duugu/sku-wiki-deutsch/wiki/How-To-Quests#todesritter-quest-das-ende-f%C3%BCr-alle-dinge)
 
 # So erledigst du die Quest "Der Tod kommt von oben" im Startgebiet des Todesritters
 Du musst Chat > Optionen > Einstellungen > Standard > Chat-Typen > Flüstern von Kreaturen auf "Audio" einstellen. Benutze dann die Kontrollkugel. Du kommst automatisch in eine sich bewegende Kugel, die sich zur Startposition der Quest bewegt. Das dauert etwa 15 Sekunden. Dort bekommst du etwas geflüstert. Eine spezielle Aufgabe mit Anweisungen wird automatisch gestartet. Befolge die Anweisungen, um die Kugel zu bewegen und die Zaubersprüche der Kugel zu benutzen. 
