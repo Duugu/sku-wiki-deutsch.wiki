@@ -1,4 +1,6 @@
-Willkommen beim Sku Wiki!
+Willkommen beim deutschen Sku Wiki!
+
+(Das englische Sku-Wiki findest du hier: https://github.com/Duugu/Sku/wiki)
 
 Hier sind einige Hauptseiten. Diese Seiten erreichst du auch auf jeder Seite über die Seitennavigationsleiste.
 - [Wiki Startseite](https://github.com/Duugu/sku-wiki-deutsch/wiki/Home) (diese Seite)
