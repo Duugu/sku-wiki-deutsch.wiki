@@ -36,9 +36,9 @@ Server/Realms und Gilden (falls es Gildenvorschläge für einen Server gibt):
 - Horde: Mirage Raceway (Englisch); keine empfohlene Gilde 
 
 ### U.S. Region:
-- Allianz: Pagle (US East); vorgeschlagene Gilde: "Empathie" oder "Leere Zone Kommune"
-- Allianz: Windseeker (US-Ost); vorgeschlagene Gilde: "Bulldozer"
-- Horde: Askandi (US-Ost); keine vorgeschlagene Gilde
+- Allianz: Pagle (US East); empfohlene Gilde: "empathy" oder "void zone commune"
+- Allianz: Windseeker (US East); empfohlene Gilde: "Bulldozer"
+- Horde: Askandi (US East); keine empfohlene Gilde
 
 ## Gibt es eine Anleitung für Mac-Benutzer?
 Im Moment leider nicht. Du musst die Anleitung für Windows verwenden und sie für den Mac anpassen.
