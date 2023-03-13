@@ -1,9 +1,9 @@
 # Inhaltsverzeichnis
-- [Allgemeine Tipps zum Goldverdienen](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#general-tipps-on-making-gold)
-- [Wie man tatsächlich Gold verdient](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#how-to-actually-make-gold)
-	- [Methode 1: Farmen und an einen NPC-Händler verkaufen](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#method-1-farming-and-selling-stuff-to-a-npc-merchant)
-	- [Methode 2: Farmen und Verkaufen im Auktionshaus](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#method-2-farming-and-selling-at-the-auction-house)
-	- [Methode 3: Farmen, einen Teil der Gegenstände entzaubern und die Matten aus der Entzauberung an einen Bankcharakter schicken](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#method-3-farming-disenchant-part-of-the-items-and-sent-mats-from-disenchanting-to-a-banking-character)
+- [Allgemeine Tipps zum Goldverdienen](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#allgemeine-tipps-zum-goldverdienen)
+- [Wie man tatsächlich Gold verdient](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#wie-du-tats%C3%A4chlich-gold-verdienst)
+	- [Methode 1: Farmen und an einen NPC-Händler verkaufen](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#methode-1-farmen-und-sachen-an-einen-npc-h%C3%A4ndler-verkaufen)
+	- [Methode 2: Farmen und Verkaufen im Auktionshaus](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#methode-2-farmen-und-im-auktionshaus-verkaufen)
+	- [Methode 3: Farmen, einen Teil der Gegenstände entzaubern und die Matten aus der Entzauberung an einen Bankcharakter schicken](https://github.com/Duugu/sku-wiki-deutsch/wiki/Gold-verdienen#methode-3-farmen-einen-teil-der-gegenst%C3%A4nde-entzaubern-und-die-materialien-aus-der-entzauberung-an-einen-bankcharakter-schicken)
 
 In WoW kämpft jeder am Anfang mit Geldproblemen. Deshalb ist es wichtig, einen Weg zu finden, mehr Geld zu verdienen.
 
